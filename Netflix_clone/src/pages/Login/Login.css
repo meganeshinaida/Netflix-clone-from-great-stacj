@@ -69,7 +69,8 @@
 }
 .form-switch{
   margin-top: 40px;
-    color: #fff;
+    color: grey;
+    text-decoration: none;
 
 }
 .form-switch span{
